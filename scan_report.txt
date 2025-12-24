@@ -1,0 +1,255 @@
+
+Type: Error-Based SQL Injection
+URL: http://testphp.vulnweb.com/search.php?test=query
+Severity: High
+------------------------
+
+Type: Error-Based SQL Injection
+URL: http://testphp.vulnweb.com/artists.php?artist=3
+Severity: High
+------------------------
+
+Type: Error-Based SQL Injection
+URL: http://testphp.vulnweb.com/listproducts.php?cat=1
+Severity: High
+------------------------
+
+Type: Error-Based SQL Injection
+URL: http://testphp.vulnweb.com/artists.php?artist=1
+Severity: High
+------------------------
+
+Type: Error-Based SQL Injection
+URL: http://testphp.vulnweb.com/listproducts.php?cat=3
+Severity: High
+------------------------
+
+Type: Error-Based SQL Injection
+URL: http://testphp.vulnweb.com/artists.php?artist=2
+Severity: High
+------------------------
+
+Type: Error-Based SQL Injection
+URL: http://testphp.vulnweb.com/listproducts.php?cat=4
+Severity: High
+------------------------
+
+Type: Error-Based SQL Injection
+URL: http://testphp.vulnweb.com/listproducts.php?cat=2
+Severity: High
+------------------------
+
+Type: XSS
+URL: http://testphp.vulnweb.com/hpp/?pp=12
+Severity: High
+------------------------
+
+Type: XSS
+URL: http://testphp.vulnweb.com/artists.php?artist=3
+Severity: High
+------------------------
+
+Type: XSS
+URL: http://testphp.vulnweb.com/listproducts.php?cat=1
+Severity: High
+------------------------
+
+Type: XSS
+URL: http://testphp.vulnweb.com/artists.php?artist=1
+Severity: High
+------------------------
+
+Type: XSS
+URL: http://testphp.vulnweb.com/listproducts.php?cat=3
+Severity: High
+------------------------
+
+Type: XSS
+URL: http://testphp.vulnweb.com/hpp/params.php?p=valid&pp=12
+Severity: High
+------------------------
+
+Type: XSS
+URL: http://testphp.vulnweb.com/artists.php?artist=2
+Severity: High
+------------------------
+
+Type: XSS
+URL: http://testphp.vulnweb.com/listproducts.php?cat=4
+Severity: High
+------------------------
+
+Type: XSS
+URL: http://testphp.vulnweb.com/listproducts.php?cat=2
+Severity: High
+------------------------
+
+Type: Directory Exposure
+URL: http://testphp.vulnweb.com/admin
+Severity: Low
+------------------------
+
+Type: Directory Exposure
+URL: http://testphp.vulnweb.com/cpanel
+Severity: Info
+------------------------
+
+Type: Directory Exposure
+URL: http://testphp.vulnweb.com/dashboard
+Severity: Info
+------------------------
+
+Type: Directory Exposure
+URL: http://testphp.vulnweb.com/phpmyadmin
+Severity: Info
+------------------------
+
+Type: Directory Exposure
+URL: http://testphp.vulnweb.com/login
+Severity: Info
+------------------------
+
+Type: Directory Exposure
+URL: http://testphp.vulnweb.com/wp-admin
+Severity: Info
+------------------------
+
+Type: Directory Exposure
+URL: http://testphp.vulnweb.com/config.php
+Severity: Info
+------------------------
+
+Type: Directory Exposure
+URL: http://testphp.vulnweb.com/settings.json
+Severity: Info
+------------------------
+
+Type: Directory Exposure
+URL: http://testphp.vulnweb.com/.env
+Severity: Info
+------------------------
+
+Type: Directory Exposure
+URL: http://testphp.vulnweb.com/database.sql
+Severity: Info
+------------------------
+
+Type: Directory Exposure
+URL: http://testphp.vulnweb.com/index.old
+Severity: Info
+------------------------
+
+Type: Directory Exposure
+URL: http://testphp.vulnweb.com/index.bak
+Severity: High
+------------------------
+
+Type: Directory Exposure
+URL: http://testphp.vulnweb.com/index.tmp
+Severity: Info
+------------------------
+
+Type: Directory Exposure
+URL: http://testphp.vulnweb.com/index.backup
+Severity: Info
+------------------------
+
+Type: Directory Exposure
+URL: http://testphp.vulnweb.com/config.bak
+Severity: Info
+------------------------
+
+Type: Directory Exposure
+URL: http://testphp.vulnweb.com/config.old
+Severity: Info
+------------------------
+
+Type: Directory Exposure
+URL: http://testphp.vulnweb.com/config.tmp
+Severity: Info
+------------------------
+
+Type: Directory Exposure
+URL: http://testphp.vulnweb.com/config.backup
+Severity: Info
+------------------------
+
+Type: Directory Exposure
+URL: http://testphp.vulnweb.com/database.bak
+Severity: Info
+------------------------
+
+Type: Directory Exposure
+URL: http://testphp.vulnweb.com/database.old
+Severity: Info
+------------------------
+
+Type: Directory Exposure
+URL: http://testphp.vulnweb.com/database.tmp
+Severity: Info
+------------------------
+
+Type: Directory Exposure
+URL: http://testphp.vulnweb.com/database.backup
+Severity: Info
+------------------------
+
+Type: Directory Exposure
+URL: http://testphp.vulnweb.com/backup.bak
+Severity: Info
+------------------------
+
+Type: Directory Exposure
+URL: http://testphp.vulnweb.com/backup.old
+Severity: Info
+------------------------
+
+Type: Directory Exposure
+URL: http://testphp.vulnweb.com/backup.tmp
+Severity: Info
+------------------------
+
+Type: Directory Exposure
+URL: http://testphp.vulnweb.com/backup.backup
+Severity: Info
+------------------------
+
+Type: Directory Exposure
+URL: http://testphp.vulnweb.com/site.bak
+Severity: Info
+------------------------
+
+Type: Directory Exposure
+URL: http://testphp.vulnweb.com/site.backup
+Severity: Info
+------------------------
+
+Type: Directory Exposure
+URL: http://testphp.vulnweb.com/site.tmp
+Severity: Info
+------------------------
+
+Type: Directory Exposure
+URL: http://testphp.vulnweb.com/site.old
+Severity: Info
+------------------------
+
+Type: Directory Exposure
+URL: http://testphp.vulnweb.com/www.bak
+Severity: Info
+------------------------
+
+Type: Directory Exposure
+URL: http://testphp.vulnweb.com/www.tmp
+Severity: Info
+------------------------
+
+Type: Directory Exposure
+URL: http://testphp.vulnweb.com/www.old
+Severity: Info
+------------------------
+
+Type: Directory Exposure
+URL: http://testphp.vulnweb.com/www.backup
+Severity: Info
+------------------------

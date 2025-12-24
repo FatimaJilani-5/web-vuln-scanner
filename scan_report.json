@@ -1,0 +1,461 @@
+[
+    {
+        "type": "Error-Based SQL Injection",
+        "url": "http://testphp.vulnweb.com/search.php?test=query",
+        "severity": "High",
+        "description": "Error-Based SQL Injection",
+        "evidence": "'",
+        "mitigation": "Use prepared statements and input validation",
+        "colored_type": "[bold red]Error-Based SQL Injection[/bold red]"
+    },
+    {
+        "type": "Error-Based SQL Injection",
+        "url": "http://testphp.vulnweb.com/artists.php?artist=3",
+        "severity": "High",
+        "description": "Error-Based SQL Injection",
+        "evidence": "'",
+        "mitigation": "Use prepared statements and input validation",
+        "colored_type": "[bold red]Error-Based SQL Injection[/bold red]"
+    },
+    {
+        "type": "Error-Based SQL Injection",
+        "url": "http://testphp.vulnweb.com/listproducts.php?cat=1",
+        "severity": "High",
+        "description": "Error-Based SQL Injection",
+        "evidence": "'",
+        "mitigation": "Use prepared statements and input validation",
+        "colored_type": "[bold red]Error-Based SQL Injection[/bold red]"
+    },
+    {
+        "type": "Error-Based SQL Injection",
+        "url": "http://testphp.vulnweb.com/artists.php?artist=1",
+        "severity": "High",
+        "description": "Error-Based SQL Injection",
+        "evidence": "'",
+        "mitigation": "Use prepared statements and input validation",
+        "colored_type": "[bold red]Error-Based SQL Injection[/bold red]"
+    },
+    {
+        "type": "Error-Based SQL Injection",
+        "url": "http://testphp.vulnweb.com/listproducts.php?cat=3",
+        "severity": "High",
+        "description": "Error-Based SQL Injection",
+        "evidence": "'",
+        "mitigation": "Use prepared statements and input validation",
+        "colored_type": "[bold red]Error-Based SQL Injection[/bold red]"
+    },
+    {
+        "type": "Error-Based SQL Injection",
+        "url": "http://testphp.vulnweb.com/artists.php?artist=2",
+        "severity": "High",
+        "description": "Error-Based SQL Injection",
+        "evidence": "'",
+        "mitigation": "Use prepared statements and input validation",
+        "colored_type": "[bold red]Error-Based SQL Injection[/bold red]"
+    },
+    {
+        "type": "Error-Based SQL Injection",
+        "url": "http://testphp.vulnweb.com/listproducts.php?cat=4",
+        "severity": "High",
+        "description": "Error-Based SQL Injection",
+        "evidence": "'",
+        "mitigation": "Use prepared statements and input validation",
+        "colored_type": "[bold red]Error-Based SQL Injection[/bold red]"
+    },
+    {
+        "type": "Error-Based SQL Injection",
+        "url": "http://testphp.vulnweb.com/listproducts.php?cat=2",
+        "severity": "High",
+        "description": "Error-Based SQL Injection",
+        "evidence": "'",
+        "mitigation": "Use prepared statements and input validation",
+        "colored_type": "[bold red]Error-Based SQL Injection[/bold red]"
+    },
+    {
+        "type": "XSS",
+        "url": "http://testphp.vulnweb.com/hpp/?pp=12",
+        "severity": "High",
+        "description": "Reflected XSS",
+        "evidence": "<script>alert('XSS')</script>",
+        "mitigation": "Escape output and use Content Security Policy",
+        "colored_type": "[bold red]XSS[/bold red]"
+    },
+    {
+        "type": "XSS",
+        "url": "http://testphp.vulnweb.com/artists.php?artist=3",
+        "severity": "High",
+        "description": "Reflected XSS",
+        "evidence": "<script>alert('XSS')</script>",
+        "mitigation": "Escape output and use Content Security Policy",
+        "colored_type": "[bold red]XSS[/bold red]"
+    },
+    {
+        "type": "XSS",
+        "url": "http://testphp.vulnweb.com/listproducts.php?cat=1",
+        "severity": "High",
+        "description": "Reflected XSS",
+        "evidence": "<script>alert('XSS')</script>",
+        "mitigation": "Escape output and use Content Security Policy",
+        "colored_type": "[bold red]XSS[/bold red]"
+    },
+    {
+        "type": "XSS",
+        "url": "http://testphp.vulnweb.com/artists.php?artist=1",
+        "severity": "High",
+        "description": "Reflected XSS",
+        "evidence": "<script>alert('XSS')</script>",
+        "mitigation": "Escape output and use Content Security Policy",
+        "colored_type": "[bold red]XSS[/bold red]"
+    },
+    {
+        "type": "XSS",
+        "url": "http://testphp.vulnweb.com/listproducts.php?cat=3",
+        "severity": "High",
+        "description": "Reflected XSS",
+        "evidence": "<script>alert('XSS')</script>",
+        "mitigation": "Escape output and use Content Security Policy",
+        "colored_type": "[bold red]XSS[/bold red]"
+    },
+    {
+        "type": "XSS",
+        "url": "http://testphp.vulnweb.com/hpp/params.php?p=valid&pp=12",
+        "severity": "High",
+        "description": "Reflected XSS",
+        "evidence": "<script>alert('XSS')</script>",
+        "mitigation": "Escape output and use Content Security Policy",
+        "colored_type": "[bold red]XSS[/bold red]"
+    },
+    {
+        "type": "XSS",
+        "url": "http://testphp.vulnweb.com/artists.php?artist=2",
+        "severity": "High",
+        "description": "Reflected XSS",
+        "evidence": "<script>alert('XSS')</script>",
+        "mitigation": "Escape output and use Content Security Policy",
+        "colored_type": "[bold red]XSS[/bold red]"
+    },
+    {
+        "type": "XSS",
+        "url": "http://testphp.vulnweb.com/listproducts.php?cat=4",
+        "severity": "High",
+        "description": "Reflected XSS",
+        "evidence": "<script>alert('XSS')</script>",
+        "mitigation": "Escape output and use Content Security Policy",
+        "colored_type": "[bold red]XSS[/bold red]"
+    },
+    {
+        "type": "XSS",
+        "url": "http://testphp.vulnweb.com/listproducts.php?cat=2",
+        "severity": "High",
+        "description": "Reflected XSS",
+        "evidence": "<script>alert('XSS')</script>",
+        "mitigation": "Escape output and use Content Security Policy",
+        "colored_type": "[bold red]XSS[/bold red]"
+    },
+    {
+        "type": "Directory Exposure",
+        "url": "http://testphp.vulnweb.com/admin",
+        "severity": "Low",
+        "description": "Directory Exposure",
+        "evidence": "301",
+        "mitigation": "Restrict access to sensitive paths",
+        "colored_type": "[green]Directory Exposure[/green]"
+    },
+    {
+        "type": "Directory Exposure",
+        "url": "http://testphp.vulnweb.com/cpanel",
+        "severity": "Info",
+        "description": "Directory Exposure",
+        "evidence": "404",
+        "mitigation": "Restrict access to sensitive paths",
+        "colored_type": "Directory Exposure"
+    },
+    {
+        "type": "Directory Exposure",
+        "url": "http://testphp.vulnweb.com/dashboard",
+        "severity": "Info",
+        "description": "Directory Exposure",
+        "evidence": "404",
+        "mitigation": "Restrict access to sensitive paths",
+        "colored_type": "Directory Exposure"
+    },
+    {
+        "type": "Directory Exposure",
+        "url": "http://testphp.vulnweb.com/phpmyadmin",
+        "severity": "Info",
+        "description": "Directory Exposure",
+        "evidence": "404",
+        "mitigation": "Restrict access to sensitive paths",
+        "colored_type": "Directory Exposure"
+    },
+    {
+        "type": "Directory Exposure",
+        "url": "http://testphp.vulnweb.com/login",
+        "severity": "Info",
+        "description": "Directory Exposure",
+        "evidence": "404",
+        "mitigation": "Restrict access to sensitive paths",
+        "colored_type": "Directory Exposure"
+    },
+    {
+        "type": "Directory Exposure",
+        "url": "http://testphp.vulnweb.com/wp-admin",
+        "severity": "Info",
+        "description": "Directory Exposure",
+        "evidence": "404",
+        "mitigation": "Restrict access to sensitive paths",
+        "colored_type": "Directory Exposure"
+    },
+    {
+        "type": "Directory Exposure",
+        "url": "http://testphp.vulnweb.com/config.php",
+        "severity": "Info",
+        "description": "Directory Exposure",
+        "evidence": "404",
+        "mitigation": "Restrict access to sensitive paths",
+        "colored_type": "Directory Exposure"
+    },
+    {
+        "type": "Directory Exposure",
+        "url": "http://testphp.vulnweb.com/settings.json",
+        "severity": "Info",
+        "description": "Directory Exposure",
+        "evidence": "404",
+        "mitigation": "Restrict access to sensitive paths",
+        "colored_type": "Directory Exposure"
+    },
+    {
+        "type": "Directory Exposure",
+        "url": "http://testphp.vulnweb.com/.env",
+        "severity": "Info",
+        "description": "Directory Exposure",
+        "evidence": "404",
+        "mitigation": "Restrict access to sensitive paths",
+        "colored_type": "Directory Exposure"
+    },
+    {
+        "type": "Directory Exposure",
+        "url": "http://testphp.vulnweb.com/database.sql",
+        "severity": "Info",
+        "description": "Directory Exposure",
+        "evidence": "404",
+        "mitigation": "Restrict access to sensitive paths",
+        "colored_type": "Directory Exposure"
+    },
+    {
+        "type": "Directory Exposure",
+        "url": "http://testphp.vulnweb.com/index.old",
+        "severity": "Info",
+        "description": "Directory Exposure",
+        "evidence": "404",
+        "mitigation": "Restrict access to sensitive paths",
+        "colored_type": "Directory Exposure"
+    },
+    {
+        "type": "Directory Exposure",
+        "url": "http://testphp.vulnweb.com/index.bak",
+        "severity": "High",
+        "description": "Directory Exposure",
+        "evidence": "200",
+        "mitigation": "Restrict access to sensitive paths",
+        "colored_type": "[bold red]Directory Exposure[/bold red]"
+    },
+    {
+        "type": "Directory Exposure",
+        "url": "http://testphp.vulnweb.com/index.tmp",
+        "severity": "Info",
+        "description": "Directory Exposure",
+        "evidence": "404",
+        "mitigation": "Restrict access to sensitive paths",
+        "colored_type": "Directory Exposure"
+    },
+    {
+        "type": "Directory Exposure",
+        "url": "http://testphp.vulnweb.com/index.backup",
+        "severity": "Info",
+        "description": "Directory Exposure",
+        "evidence": "404",
+        "mitigation": "Restrict access to sensitive paths",
+        "colored_type": "Directory Exposure"
+    },
+    {
+        "type": "Directory Exposure",
+        "url": "http://testphp.vulnweb.com/config.bak",
+        "severity": "Info",
+        "description": "Directory Exposure",
+        "evidence": "404",
+        "mitigation": "Restrict access to sensitive paths",
+        "colored_type": "Directory Exposure"
+    },
+    {
+        "type": "Directory Exposure",
+        "url": "http://testphp.vulnweb.com/config.old",
+        "severity": "Info",
+        "description": "Directory Exposure",
+        "evidence": "404",
+        "mitigation": "Restrict access to sensitive paths",
+        "colored_type": "Directory Exposure"
+    },
+    {
+        "type": "Directory Exposure",
+        "url": "http://testphp.vulnweb.com/config.tmp",
+        "severity": "Info",
+        "description": "Directory Exposure",
+        "evidence": "404",
+        "mitigation": "Restrict access to sensitive paths",
+        "colored_type": "Directory Exposure"
+    },
+    {
+        "type": "Directory Exposure",
+        "url": "http://testphp.vulnweb.com/config.backup",
+        "severity": "Info",
+        "description": "Directory Exposure",
+        "evidence": "404",
+        "mitigation": "Restrict access to sensitive paths",
+        "colored_type": "Directory Exposure"
+    },
+    {
+        "type": "Directory Exposure",
+        "url": "http://testphp.vulnweb.com/database.bak",
+        "severity": "Info",
+        "description": "Directory Exposure",
+        "evidence": "404",
+        "mitigation": "Restrict access to sensitive paths",
+        "colored_type": "Directory Exposure"
+    },
+    {
+        "type": "Directory Exposure",
+        "url": "http://testphp.vulnweb.com/database.old",
+        "severity": "Info",
+        "description": "Directory Exposure",
+        "evidence": "404",
+        "mitigation": "Restrict access to sensitive paths",
+        "colored_type": "Directory Exposure"
+    },
+    {
+        "type": "Directory Exposure",
+        "url": "http://testphp.vulnweb.com/database.tmp",
+        "severity": "Info",
+        "description": "Directory Exposure",
+        "evidence": "404",
+        "mitigation": "Restrict access to sensitive paths",
+        "colored_type": "Directory Exposure"
+    },
+    {
+        "type": "Directory Exposure",
+        "url": "http://testphp.vulnweb.com/database.backup",
+        "severity": "Info",
+        "description": "Directory Exposure",
+        "evidence": "404",
+        "mitigation": "Restrict access to sensitive paths",
+        "colored_type": "Directory Exposure"
+    },
+    {
+        "type": "Directory Exposure",
+        "url": "http://testphp.vulnweb.com/backup.bak",
+        "severity": "Info",
+        "description": "Directory Exposure",
+        "evidence": "404",
+        "mitigation": "Restrict access to sensitive paths",
+        "colored_type": "Directory Exposure"
+    },
+    {
+        "type": "Directory Exposure",
+        "url": "http://testphp.vulnweb.com/backup.old",
+        "severity": "Info",
+        "description": "Directory Exposure",
+        "evidence": "404",
+        "mitigation": "Restrict access to sensitive paths",
+        "colored_type": "Directory Exposure"
+    },
+    {
+        "type": "Directory Exposure",
+        "url": "http://testphp.vulnweb.com/backup.tmp",
+        "severity": "Info",
+        "description": "Directory Exposure",
+        "evidence": "404",
+        "mitigation": "Restrict access to sensitive paths",
+        "colored_type": "Directory Exposure"
+    },
+    {
+        "type": "Directory Exposure",
+        "url": "http://testphp.vulnweb.com/backup.backup",
+        "severity": "Info",
+        "description": "Directory Exposure",
+        "evidence": "404",
+        "mitigation": "Restrict access to sensitive paths",
+        "colored_type": "Directory Exposure"
+    },
+    {
+        "type": "Directory Exposure",
+        "url": "http://testphp.vulnweb.com/site.bak",
+        "severity": "Info",
+        "description": "Directory Exposure",
+        "evidence": "404",
+        "mitigation": "Restrict access to sensitive paths",
+        "colored_type": "Directory Exposure"
+    },
+    {
+        "type": "Directory Exposure",
+        "url": "http://testphp.vulnweb.com/site.backup",
+        "severity": "Info",
+        "description": "Directory Exposure",
+        "evidence": "404",
+        "mitigation": "Restrict access to sensitive paths",
+        "colored_type": "Directory Exposure"
+    },
+    {
+        "type": "Directory Exposure",
+        "url": "http://testphp.vulnweb.com/site.tmp",
+        "severity": "Info",
+        "description": "Directory Exposure",
+        "evidence": "404",
+        "mitigation": "Restrict access to sensitive paths",
+        "colored_type": "Directory Exposure"
+    },
+    {
+        "type": "Directory Exposure",
+        "url": "http://testphp.vulnweb.com/site.old",
+        "severity": "Info",
+        "description": "Directory Exposure",
+        "evidence": "404",
+        "mitigation": "Restrict access to sensitive paths",
+        "colored_type": "Directory Exposure"
+    },
+    {
+        "type": "Directory Exposure",
+        "url": "http://testphp.vulnweb.com/www.bak",
+        "severity": "Info",
+        "description": "Directory Exposure",
+        "evidence": "404",
+        "mitigation": "Restrict access to sensitive paths",
+        "colored_type": "Directory Exposure"
+    },
+    {
+        "type": "Directory Exposure",
+        "url": "http://testphp.vulnweb.com/www.tmp",
+        "severity": "Info",
+        "description": "Directory Exposure",
+        "evidence": "404",
+        "mitigation": "Restrict access to sensitive paths",
+        "colored_type": "Directory Exposure"
+    },
+    {
+        "type": "Directory Exposure",
+        "url": "http://testphp.vulnweb.com/www.old",
+        "severity": "Info",
+        "description": "Directory Exposure",
+        "evidence": "404",
+        "mitigation": "Restrict access to sensitive paths",
+        "colored_type": "Directory Exposure"
+    },
+    {
+        "type": "Directory Exposure",
+        "url": "http://testphp.vulnweb.com/www.backup",
+        "severity": "Info",
+        "description": "Directory Exposure",
+        "evidence": "404",
+        "mitigation": "Restrict access to sensitive paths",
+        "colored_type": "Directory Exposure"
+    }
+]
